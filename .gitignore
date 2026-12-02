@@ -1,0 +1,14 @@
+# Archives brutes historiques RÉCIT-MST exclues du dépôt GitHub propre
+https___recitmst.qc.ca_fiches-partenariat.html
+https___recitmst.qc.ca_fiches-partenariat_files/
+gems-recitmst/
+recit-mst-*/
+Gem_Partenariat_1er_Cycle.md
+taxonomie-de-bloom-revisee.pdf
+
+# Fichiers Python / Tests / Système
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db

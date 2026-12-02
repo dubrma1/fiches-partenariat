@@ -1,0 +1,171 @@
+﻿recit_id;statut_alignement;codes_canoniques;source_cible;enonce_origine
+D-001;CONSOLIDE_EXTENSION_QC;QCD001;qc_misconceptions_ext.csv;Il faut un laboratoire pour expérimenter.
+D-003;CONSOLIDE_EXTENSION_QC;QCD001;qc_misconceptions_ext.csv;Il est facile ou possible de contrôler toutes les variables d'une expérimentation.
+D-004;CONSOLIDE_EXTENSION_QC;QCD002;qc_misconceptions_ext.csv;Une bonne expérience reproduit toujours les mêmes résultats.
+D-005;CONSOLIDE_EXTENSION_QC;QCD001;qc_misconceptions_ext.csv;L'unité de mesure, l'instrument ou la substance est la variable.
+D-006;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;L'utilisation en sciences d'un vocabulaire précis n'est pas nécessairement utile ou nécessaire.
+D-007;CONSOLIDE_EXTENSION_QC;QCD002;qc_misconceptions_ext.csv;Une mesure n'est pas une observation.
+D-008;CONSOLIDE_EXTENSION_QC;QCD002;qc_misconceptions_ext.csv;L'hypothèse est une devinette.
+D-009;CONSOLIDE_EXTENSION_QC;QCD002;qc_misconceptions_ext.csv;Une hypothèse infirmée est un échec (d'où le biais de confirmation).
+D-010;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;La conclusion est un simple résumé.
+D-011;CONSOLIDE_EXTENSION_QC;QCD003;qc_misconceptions_ext.csv;Une expérience réussie mène à la vérité.
+D-012;CONSOLIDE_EXTENSION_QC;QCD003;qc_misconceptions_ext.csv;La science est une vérité immuable.
+M-001;CONSOLIDE_EXTENSION_QC;QCM001;qc_misconceptions_ext.csv;Masse et volume sont synonymes.
+M-002;CONSOLIDE_EXTENSION_QC;QCM002;qc_misconceptions_ext.csv;Masse et poids sont synonymes.
+M-003;CONSOLIDE_EXTENSION_QC;QCM003;qc_misconceptions_ext.csv;Un objet plus volumineux a nécessairement une masse plus élevée.
+M-004;FUSION_BSCS_EXISTANT;EGM064|AMM016;bscs_misconceptions_db_fr.csv;Les gaz n'ont pas de masse.
+M-005;FUSION_BSCS_EXISTANT;AMM016|AMM128;bscs_misconceptions_db_fr.csv;À volumes égaux, un solide a masse plus élevée qu'un liquide ou un gaz.
+M-006;CONSOLIDE_EXTENSION_QC;QCM004;qc_misconceptions_ext.csv;Les liquides n'ont qu'un volume, pas de masse.
+M-007;FUSION_BSCS_EXISTANT;AMM022;bscs_misconceptions_db_fr.csv;Ce qui est invisible n'a pas de masse. P.ex. un gaz.
+M-008;CONSOLIDE_EXTENSION_QC;QCM004;qc_misconceptions_ext.csv;Un contenant qui contient un gaz est plus léger.
+M-009;FUSION_BSCS_EXISTANT;FMM091;bscs_misconceptions_db_fr.csv;Un objet posé sur une table n'a plus de poids.
+M-010;CONSOLIDE_EXTENSION_QC;QCM005;qc_misconceptions_ext.csv;Changer la forme d'un objet en change la masse.
+M-011;FUSION_BSCS_EXISTANT;SCM027|SCM010|SCM075;bscs_misconceptions_db_fr.csv;La matière peut être créée ou disparaître lors d'un changement chimique.
+M-012;FUSION_BSCS_EXISTANT;SCM029|SCM041;bscs_misconceptions_db_fr.csv;Les gaz ne comptent pas dans les problèmes de conservation de la masse. P.ex. La masse diminue quand un gaz s'échappe, sans égard à l'ouverture/fermeture du système.
+M-013;FUSION_BSCS_EXISTANT;SCM010|SCM028;bscs_misconceptions_db_fr.csv;Le soluté disparaît lors d'une dissolution.
+M-015;CONSOLIDE_EXTENSION_QC;QCM006;qc_misconceptions_ext.csv;La masse volumique est proportionnelle au volume. P.ex. un objet plus volumineux a une plus grande masse volumique.
+M-016;FUSION_BSCS_EXISTANT;SCM081;bscs_misconceptions_db_fr.csv;La masse volumique change avec la quantité de matière (planche trouée, quantité de substance).
+M-017;CONSOLIDE_EXTENSION_QC;QCM007;qc_misconceptions_ext.csv;La masse volumique est une propriété immuable de la substance, peu importe l'état ou la compression.
+M-018;CONSOLIDE_EXTENSION_QC;QCM008;qc_misconceptions_ext.csv;Tous les bois flottent.
+M-019;CONSOLIDE_EXTENSION_QC;QCM008;qc_misconceptions_ext.csv;La texture ou la viscosité fait flotter un objet.
+M-020;CONSOLIDE_EXTENSION_QC;QCM008;qc_misconceptions_ext.csv;L'air n'exerce pas de poussée.
+M-021;CONSOLIDE_EXTENSION_QC;QCM009;qc_misconceptions_ext.csv;Les objets translucides sont nécessairement des substances pures. P.ex. L'air ne peut pas être un mélange.
+M-023;CONSOLIDE_EXTENSION_QC;QCM010;qc_misconceptions_ext.csv;Le volume de la solution est égal au volume de solvant.
+M-024;CONSOLIDE_EXTENSION_QC;QCM011;qc_misconceptions_ext.csv;Le volume de la solution est la somme du volume d'eau et de la masse de soluté.
+M-025;CONSOLIDE_EXTENSION_QC;QCM010;qc_misconceptions_ext.csv;La concentration est le résultat de la division de la masse de soluté par le volume d'eau. P.ex. Préparer un litre de solution, c'est ajouter un litre d'eau.
+M-026;CONSOLIDE_EXTENSION_QC;QCM012;qc_misconceptions_ext.csv;"Seuls les acides sont dangereux; les bases sont faibles et sans danger."
+M-027;CONSOLIDE_EXTENSION_QC;QCM013;qc_misconceptions_ext.csv;Le pH est un indice invariable d'une substance et donne une mesure sa réactivité.
+M-028;CONSOLIDE_EXTENSION_QC;QCM013;qc_misconceptions_ext.csv;Une solution plus concentrée a un pH plus élevé.
+M-029;CONSOLIDE_EXTENSION_QC;QCM014;qc_misconceptions_ext.csv;Diluer, c'est neutraliser.
+M-031;CONSOLIDE_EXTENSION_QC;QCM013;qc_misconceptions_ext.csv;La température n'a aucun effet sur le pH.
+M-032;CONSOLIDE_EXTENSION_QC;QCM015;qc_misconceptions_ext.csv;Tout indicateur devient bleu en présence d'une base.
+M-033;CONSOLIDE_EXTENSION_QC;QCM014;qc_misconceptions_ext.csv;Un métal plongé dans une substance ne peut pas altérer son pH.
+M-034;CONSOLIDE_EXTENSION_QC;QCM012;qc_misconceptions_ext.csv;Tout aliment est neutre.
+M-035;CONSOLIDE_EXTENSION_QC;QCM014;qc_misconceptions_ext.csv;Les sels sont toujours neutres.
+M-036;CONSOLIDE_EXTENSION_QC;QCM016;qc_misconceptions_ext.csv;Les électrons viennent de l'air.
+M-037;CONSOLIDE_EXTENSION_QC;QCM016;qc_misconceptions_ext.csv;Ce sont les protons qui se déplacent. P.ex. une charge positive peut résulter d'un gain de protons.
+M-038;CONSOLIDE_EXTENSION_QC;QCM016;qc_misconceptions_ext.csv;Un atome qui perd des électrons devient négatif.
+M-040;CONSOLIDE_EXTENSION_QC;QCM017;qc_misconceptions_ext.csv;Un composé ionique solide conduit l'électricité.
+M-041;CONSOLIDE_EXTENSION_QC;QCM018;qc_misconceptions_ext.csv;Un seul fil suffit pour allumer une ampoule : le courant n'a pas besoin de revenir à la source (modèle unipolaire).
+M-042;CONSOLIDE_EXTENSION_QC;QCM019;qc_misconceptions_ext.csv;Le courant est consommé par les ampoules ou les composants : la première ampoule brille plus que la suivante.
+M-043;CONSOLIDE_EXTENSION_QC;QCM019;qc_misconceptions_ext.csv;L'ampoule la plus proche de la borne positive ou de l'interrupteur brille plus : le courant vient du positif.
+M-044;CONSOLIDE_EXTENSION_QC;QCM020;qc_misconceptions_ext.csv;Dans deux branches d'un circuit électrique en parallèle, les ampoules branchées sur le parcours le plus long allumeront moins.
+M-045;CONSOLIDE_EXTENSION_QC;QCM018;qc_misconceptions_ext.csv;Le courant est présent dans le fil jusqu'à la coupure, comme l'eau dans un tuyau.
+M-048;CONSOLIDE_EXTENSION_QC;QCM020;qc_misconceptions_ext.csv;Plus de composantes donnent plus de courant.
+M-049;CONSOLIDE_EXTENSION_QC;QCM020;qc_misconceptions_ext.csv;L'ohm est une mesure de puissance.
+M-050;CONSOLIDE_EXTENSION_QC;QCM017;qc_misconceptions_ext.csv;Tout liquide conduit l'électricité, même l'eau pure.
+M-051;CONSOLIDE_EXTENSION_QC;QCM017;qc_misconceptions_ext.csv;Seuls les métaux solides conduisent l'électricité.
+M-052;CONSOLIDE_EXTENSION_QC;QCM017;qc_misconceptions_ext.csv;Une solution trop salée bloque le courant.
+M-053;CONSOLIDE_EXTENSION_QC;QCM021;qc_misconceptions_ext.csv;Les pôles d'un aimant sont positif et négatif.
+M-054;CONSOLIDE_EXTENSION_QC;QCM021;qc_misconceptions_ext.csv;Un aimant brisé donne un pôle seul.
+M-055;CONSOLIDE_EXTENSION_QC;QCM021;qc_misconceptions_ext.csv;Tous les métaux sont attirés par un aimant.
+M-056;CONSOLIDE_EXTENSION_QC;QCM022;qc_misconceptions_ext.csv;Seuls les aimants produisent des phénomènes magnétiques.
+M-057;CONSOLIDE_EXTENSION_QC;QCM022;qc_misconceptions_ext.csv;Le champ magnétique est limité aux abords de l'aimant et ne traverse pas les matériaux (une gaine de caoutchouc le bloque).
+M-058;CONSOLIDE_EXTENSION_QC;QCM022;qc_misconceptions_ext.csv;Un fil plus long produit un champ magnétique plus intense.
+M-059;FUSION_BSCS_EXISTANT;FMM090|FMM106|FMM110|FMM129;bscs_misconceptions_db_fr.csv;Un mouvement exige une force constante : un objet lancé garde une force (impetus) qui s'épuise, puis s'arrête quand elle cesse.
+M-060;CONSOLIDE_EXTENSION_QC;QCM023;qc_misconceptions_ext.csv;Il faut vaincre le poids d'un objet pour le mettre en mouvement, même dans l'espace.
+M-061;FUSION_BSCS_EXISTANT;FMM117|FMM120;bscs_misconceptions_db_fr.csv;La vitesse continue d'augmenter après l'arrêt d'une force.
+M-062;CONSOLIDE_EXTENSION_QC;QCM024;qc_misconceptions_ext.csv;L'action et la réaction sont inégales ou successives.
+M-063;CONSOLIDE_EXTENSION_QC;QCM024;qc_misconceptions_ext.csv;L'astre le plus massif attire plus fort : la gravité « fait tomber », sans attraction mutuelle.
+M-064;FUSION_BSCS_EXISTANT;FMM091;bscs_misconceptions_db_fr.csv;Un objet immobile ne subit aucune force.
+M-065;CONSOLIDE_EXTENSION_QC;QCM023;qc_misconceptions_ext.csv;Équilibre veut dire immobilité : un objet en mouvement ne peut pas être en équilibre.
+M-066;FUSION_BSCS_EXISTANT;FMM115;bscs_misconceptions_db_fr.csv;La force est une grandeur scalaire : les forces s'additionnent comme des nombres.
+M-067;CONSOLIDE_EXTENSION_QC;QCM025;qc_misconceptions_ext.csv;Direction et sens sont synonymes.
+M-068;CONSOLIDE_EXTENSION_QC;QCM025;qc_misconceptions_ext.csv;Un objet lâché d'un avion en mouvement tombe tout droit.
+M-070;CONSOLIDE_EXTENSION_QC;QCM025;qc_misconceptions_ext.csv;La gravité change au cours du mouvement d'un pendule.
+M-071;CONSOLIDE_EXTENSION_QC;QCM025;qc_misconceptions_ext.csv;La force centrifuge est une vraie force.
+M-072;CONSOLIDE_EXTENSION_QC;QCM026;qc_misconceptions_ext.csv;L'accélération se produit nécessairement dans le sens du mouvement.
+M-073;CONSOLIDE_EXTENSION_QC;QCM026;qc_misconceptions_ext.csv;Ralentir ou freiner donne toujours une accélération négative.
+M-075;FUSION_BSCS_EXISTANT;FMM101;bscs_misconceptions_db_fr.csv;L'accélération augmente avec la vitesse.
+M-076;CONSOLIDE_EXTENSION_QC;QCM026;qc_misconceptions_ext.csv;Au sommet d'une trajectoire elliptique, l'accélération est toujours nulle.
+M-077;CONSOLIDE_EXTENSION_QC;QCM026;qc_misconceptions_ext.csv;Il n'y a pas de mouvement sans accélération.
+M-078;CONSOLIDE_EXTENSION_QC;QCM027;qc_misconceptions_ext.csv;Le graphique est une photographie du mouvement ou de la trajectoire.
+M-079;CONSOLIDE_EXTENSION_QC;QCM027;qc_misconceptions_ext.csv;Un graphique de vitesse doit être lu comme un graphique de position.
+M-080;CONSOLIDE_EXTENSION_QC;QCM028;qc_misconceptions_ext.csv;Boire avec une paille consiste à aspirer le liquide.
+M-081;CONSOLIDE_EXTENSION_QC;QCM028;qc_misconceptions_ext.csv;La pression s'exerce dans une seule direction, vers le bas, comme un poids.
+M-082;CONSOLIDE_EXTENSION_QC;QCM028;qc_misconceptions_ext.csv;L'air ne peut pas exercer de pression.
+M-083;FUSION_BSCS_EXISTANT;NGM010;bscs_misconceptions_db_fr.csv;Un moteur produit de l'énergie.
+M-084;FUSION_BSCS_EXISTANT;NGM060|NGM009;bscs_misconceptions_db_fr.csv;L'énergie peut être perdue ou disparaître, par exemple à cause du frottement.
+M-086;FUSION_BSCS_EXISTANT;EGM064;bscs_misconceptions_db_fr.csv;L'air ne peut pas recevoir d'énergie, car ce n'est pas un objet.
+M-087;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;Seule l'énergie mécanique obéit au principe de conservation.
+M-088;FUSION_BSCS_EXISTANT;EGM001|EGM049;bscs_misconceptions_db_fr.csv;Un objet immobile n'a pas d'énergie.
+M-089;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;Seule la vitesse contribue à l'énergie totale d'un objet.
+M-090;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;La température correspond à ce que l'on ressent.
+M-091;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;Chaleur, énergie thermique et température sont synonymes.
+M-092;FUSION_BSCS_EXISTANT;AMM038|NGM015|CLM040;bscs_misconceptions_db_fr.csv;La chaleur et le froid sont des substances qui peuvent monter, descendre, entrer, sortir, rayonner, solidifier, etc. P.ex. Le froid « sort » du frigo.
+M-093;FUSION_BSCS_EXISTANT;EGM020|EGM031;bscs_misconceptions_db_fr.csv;L'énergie thermique ne dépend pas de la masse ou de la quantité de matière.
+M-094;FUSION_BSCS_EXISTANT;EGM030|EGM028|EGM050;bscs_misconceptions_db_fr.csv;L'énergie thermique ne dépend pas du matériau, du nombre, du type ni de la vitesse des particules.
+M-095;FUSION_BSCS_EXISTANT;EGM021|EGM025|EGM049|EGM064;bscs_misconceptions_db_fr.csv;Les objets froids, inanimés ou morts, et les gaz, n'ont pas d'énergie thermique.
+M-097;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;Un manteau crée de la chaleur.
+M-098;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;À un ajout d'énergie correspond toujours une hausse de la température -même pendant la fusion ou l'ébullition (plateau ignoré).
+M-099;CONSOLIDE_EXTENSION_QC;QCM029;qc_misconceptions_ext.csv;Doubler la température double la vitesse des particules.
+M-100;CONSOLIDE_EXTENSION_QC;QCM030;qc_misconceptions_ext.csv;Briser des liaisons libère nécessairement de l'énergie.
+M-101;CONSOLIDE_EXTENSION_QC;QCM030;qc_misconceptions_ext.csv;Les réactifs n'absorbent de l'énergie que dans une réaction endothermique.
+M-102;CONSOLIDE_EXTENSION_QC;QCM030;qc_misconceptions_ext.csv;Une réaction exothermique chauffée ralentit.
+M-103;CONSOLIDE_EXTENSION_QC;QCM031;qc_misconceptions_ext.csv;Une onde est une substance.
+M-104;CONSOLIDE_EXTENSION_QC;QCM031;qc_misconceptions_ext.csv;Un mur bloque le son.
+M-105;CONSOLIDE_EXTENSION_QC;QCM031;qc_misconceptions_ext.csv;Un son plus fort va plus vite.
+M-106;CONSOLIDE_EXTENSION_QC;QCM031;qc_misconceptions_ext.csv;On voit parce qu'on ouvre les yeux, sans lumière réfléchie par l'objet.
+M-107;CONSOLIDE_EXTENSION_QC;QCM018;qc_misconceptions_ext.csv;Un circuit fermé est un circuit dans lequel aucun courant ne passe.
+M-108;CONSOLIDE_EXTENSION_QC;QCM031;qc_misconceptions_ext.csv;Onde mécanique et onde électromagnétique sont des termes équivalents.
+T-001;FUSION_BSCS_EXISTANT;WCM094|WCM070;bscs_misconceptions_db_fr.csv;L'été arrive quand la Terre est plus proche du Soleil.
+T-002;FUSION_BSCS_EXISTANT;CLM068;bscs_misconceptions_db_fr.csv;L'orbite de la Terre est une ellipse très allongée.
+T-003;FUSION_BSCS_EXISTANT;WCM101;bscs_misconceptions_db_fr.csv;Le Soleil brille plus fort l'été.
+T-004;FUSION_BSCS_EXISTANT;CLM069;bscs_misconceptions_db_fr.csv;L'axe de la Terre change de direction pendant l'année.
+T-005;FUSION_BSCS_EXISTANT;PTM010;bscs_misconceptions_db_fr.csv;Il y a une plaque tectonique par continent.
+T-006a;FUSION_BSCS_EXISTANT;PTM119;bscs_misconceptions_db_fr.csv;Les continents bougent indépendamment des plaques.
+T-006b;FUSION_BSCS_EXISTANT;PTM120|PTM031|PTM082;bscs_misconceptions_db_fr.csv;Les continents ont déjà bougé, mais ils ne bougent plus désormais.
+T-007;FUSION_BSCS_EXISTANT;PTM117;bscs_misconceptions_db_fr.csv;Les plaques tectoniques pourraient se déplacer jusqu'à mètre par an.
+T-008;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;Le trou dans la couche d'ozone est responsable du réchauffement climatique.
+T-010;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;Lors de l'effet de serre, les rayons solaires sont « piégés » dans l'atmosphère.
+T-011;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;Toutes les radiations présentent exactement les mêmes propriétés.
+T-012;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;L'effet de serre est un phénomène nécessairement nuisible.
+T-013;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;Tous les gaz émis par les humains réchauffent la Terre.
+T-014;CONSOLIDE_EXTENSION_QC;QCE001;qc_misconceptions_ext.csv;Les gaz à effet de serre font évaporer les océans.
+T-016;FUSION_BSCS_EXISTANT;WCM038;bscs_misconceptions_db_fr.csv;Les nuages sont faits d'eau à l'état gazeuse.
+T-017;FUSION_BSCS_EXISTANT;WCM043;bscs_misconceptions_db_fr.csv;L'air chaud et humide qui s'élève produit directement des précipitations, sans condensation.
+T-018;CONSOLIDE_EXTENSION_QC;QCE002;qc_misconceptions_ext.csv;L'essentiel de l'oxygène atmosphérique est généré par les forêts.
+T-019;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;La dépendance aux combustibles fossiles diminue.
+T-020;CONSOLIDE_EXTENSION_QC;QCE002;qc_misconceptions_ext.csv;"Les énergies renouvelables sont sans impact; les non renouvelables, toujours nocives."
+T-022;CONSOLIDE_EXTENSION_QC;QCE002;qc_misconceptions_ext.csv;Les phosphates sont sans effet sur l'environnement.
+T-023;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;L'espérance de vie a augmenté surtout grâce aux soins aux aînés.
+TE-001;CONSOLIDE_EXTENSION_QC;QCT001;qc_misconceptions_ext.csv;Résilient veut dire indéformable.
+TE-002;CONSOLIDE_EXTENSION_QC;QCT001;qc_misconceptions_ext.csv;"Dur veut dire résistant à tout; dur et rigide sont synonymes."
+TE-003;CONSOLIDE_EXTENSION_QC;QCT004;qc_misconceptions_ext.csv;Aucun système ne peut fournir d'avantage mécanique, l'énergie étant conservée.
+TE-004;CONSOLIDE_EXTENSION_QC;QCT004;qc_misconceptions_ext.csv;La poulie fixe est plus avantageuse que la poulie mobile.
+TE-005;CONSOLIDE_EXTENSION_QC;QCT005;qc_misconceptions_ext.csv;La technologie est synonyme d'électronique.
+V-001;CONSOLIDE_EXTENSION_QC;QCV001;qc_misconceptions_ext.csv;Les poumons aspirent l'air, comme une pompe.
+V-002;CONSOLIDE_EXTENSION_QC;QCV001;qc_misconceptions_ext.csv;Les poumons filtrent l'air.
+V-003;FUSION_BSCS_EXISTANT;BFM042|BFM078;bscs_misconceptions_db_fr.csv;La respiration ne sert qu'à faire entrer du dioxygène.
+V-005;CONSOLIDE_EXTENSION_QC;QCV001;qc_misconceptions_ext.csv;Le cœur, le cerveau, voire l'estomac, sont des organes de la respiration.
+V-006;FUSION_BSCS_EXISTANT;BFM027|BFM031|BFM040;bscs_misconceptions_db_fr.csv;Le corps est une tuyauterie continue, avec des passages directs entre les systèmes (l'eau passe par les poumons).
+V-007;CONSOLIDE_EXTENSION_QC;QCV002;qc_misconceptions_ext.csv;"L'estomac stocke et absorbe; l'intestin grêle élimine."
+V-008;FUSION_BSCS_EXISTANT;BFM013|BFM071|BFM072;bscs_misconceptions_db_fr.csv;La digestion se réduit à couper les aliments : le mécanique est confondu avec le chimique.
+V-009;CONSOLIDE_EXTENSION_QC;QCV002;qc_misconceptions_ext.csv;"La bouche et les dents ne font pas partie du système digestif; les bronches et les reins en font partie."
+V-010;CONSOLIDE_EXTENSION_QC;QCV002;qc_misconceptions_ext.csv;La fonction du système excréteur se limite à évacuer les selles : il se résume aux intestins, au rectum, et à l'anus.
+V-011;CONSOLIDE_EXTENSION_QC;QCV002;qc_misconceptions_ext.csv;Le système excréteur est synonyme de système urinaire.
+V-012;FUSION_BSCS_EXISTANT;BFM042|BFM078;bscs_misconceptions_db_fr.csv;Le CO2 n'est pas un déchet du corps.
+V-013;CONSOLIDE_EXTENSION_QC;QCV003;qc_misconceptions_ext.csv;Le cœur est entièrement à gauche de l'axe central du corps.
+V-014;CONSOLIDE_EXTENSION_QC;QCV003;qc_misconceptions_ext.csv;Les végétaux, les bactéries et les virus ont un cœur.
+V-015;CONSOLIDE_EXTENSION_QC;QCV003;qc_misconceptions_ext.csv;Le système nerveux central se résume au cerveau.
+V-016;CONSOLIDE_EXTENSION_QC;QCV003;qc_misconceptions_ext.csv;Les réflexes sont simples et les actes volontaires, complexes.
+V-017;CONSOLIDE_EXTENSION_QC;QCV004;qc_misconceptions_ext.csv;La membrane est une barrière totale, ou un passage à sens unique.
+V-018;CONSOLIDE_EXTENSION_QC;QCV004;qc_misconceptions_ext.csv;L'eau se déplace jusqu'à équilibrer les niveaux intérieur-extérieur de la cellule.
+V-019;CONSOLIDE_EXTENSION_QC;QCV004;qc_misconceptions_ext.csv;Le sel « brûle » ou « nourrit » un végétal plongé dans l'eau salée.
+V-020;FUSION_BSCS_EXISTANT;MEM013|MEM014|MEM119|MEM121|MEM123;bscs_misconceptions_db_fr.csv;La masse d'un arbre vient de la terre, de l'eau, de l'engrais ou de l'énergie solaire.
+V-021;FUSION_BSCS_EXISTANT;CEM024|CEM047;bscs_misconceptions_db_fr.csv;La croissance des cellules explique à elle seule la masse de l'arbre.
+V-022;CONSOLIDE_EXTENSION_QC;QCV005;qc_misconceptions_ext.csv;Un être vivant plus complexe a plus de chromosomes.
+V-024;FUSION_BSCS_EXISTANT;RHM012;bscs_misconceptions_db_fr.csv;Les caractères viennent du parent « le plus fort ».
+V-025;FUSION_BSCS_EXISTANT;ENM041|ENM051;bscs_misconceptions_db_fr.csv;Des individus appartiennent à une même espèce en raison de leur ressemblance, et à des espèces différentes en raison de leur dissemblance.
+V-026;CONSOLIDE_EXTENSION_QC;QCV005;qc_misconceptions_ext.csv;Mieux vaut contracter la maladie naturellement que se faire vacciner.
+V-027a;CONSOLIDE_EXTENSION_QC;QCV005;qc_misconceptions_ext.csv;Le froid rend malade.
+V-027b;CONSOLIDE_EXTENSION_QC;QCV005;qc_misconceptions_ext.csv;L'air froid nuit aux voies respiratoires.
+V-028;CONSOLIDE_EXTENSION_QC;QCV006;qc_misconceptions_ext.csv;Le condom protège de la grossesse et des ITSS à 100 %.
+V-029;CONSOLIDE_EXTENSION_QC;QCV006;qc_misconceptions_ext.csv;La pilule contraceptive protège contre les ITSS.
+V-031;CONSOLIDE_EXTENSION_QC;QCV006;qc_misconceptions_ext.csv;Les ITSS ne se transmettent que d'une seule façon.
+V-032;CONSOLIDE_EXTENSION_QC;QCV006;qc_misconceptions_ext.csv;Une ITSS traitée immunise nécessairement.
+V-033;CONSOLIDE_EXTENSION_QC;QCV006;qc_misconceptions_ext.csv;Une grossesse est impossible pendant les menstruations.
+V-034;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;Les jeunes ont des relations sexuelles plus tôt qu'avant.
+V-035;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;La sexualité se résume à la génitalité.
+V-036;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;La santé sexuelle est l'absence d'ITSS.
+V-038;EXCLU_NON_CONCEPTION;;Journal conceptions_exclues_audit.csv;Les conséquences d'une relation sexuelle sont essentiellement négatives.

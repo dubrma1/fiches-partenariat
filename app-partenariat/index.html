@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Observatoire Partenariat UQAM × Conceptions BSCS/QC &amp; PDA PFEQ</title>
+  <link rel="stylesheet" href="../_commun/css/theme-quebec.css">
+  <link rel="stylesheet" href="../../_commun/css/theme-quebec.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="piv-header">
+    <div class="piv-brand">
+      <div class="piv-emblem" aria-hidden="true">PFEQ</div>
+      <div>
+        <h1>Observatoire Changement Conceptuel — Science, Technologie &amp; P-prims</h1>
+        <p class="piv-sub">102 études Partenariat UQAM · 777 conceptions &amp; p-prims unifiés (BSCS + QC + diSessa/CI) · 810 manifestations PDA MEQ</p>
+      </div>
+    </div>
+
+    <nav class="tab-nav" role="tablist" aria-label="Sections de l'observatoire">
+      <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-action="switch-tab" data-tab="fiches">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4 3a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H4Zm2 3h8v2H6V6Zm0 4h8v2H6v-2Zm0 4h5v1.5H6V14Z"/></svg>
+        <span>Études UQAM (102)</span>
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="conceptions">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 2a6 6 0 0 0-3.8 10.65V15a1 1 0 0 0 1 1h5.6a1 1 0 0 0 1-1v-2.35A6 6 0 0 0 10 2Zm-2 15.5a.5.5 0 0 1 .5-.5h3a.5.5 0 0 1 0 1h-3a.5.5 0 0 1-.5-.5Z"/></svg>
+        <span>Conceptions &amp; P-prims (777)</span>
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="pda">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 4.5A1.5 1.5 0 0 1 4.5 3h11A1.5 1.5 0 0 1 17 4.5v11a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 15.5v-11ZM6 7h8v1.5H6V7Zm0 3.25h8v1.5H6v-1.5ZM6 13.5h5V15H6v-1.5Z" clip-rule="evenodd"/></svg>
+        <span>Ancrage PDA (810)</span>
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-action="switch-tab" data-tab="stats">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M3 16h14v1.5H3V16Zm1.5-5h2.5v4H4.5v-4Zm4.25-4h2.5v8h-2.5V7ZM13 4h2.5v11H13V4Z"/></svg>
+        <span>Inventaires &amp; Audit</span>
+      </button>
+    </nav>
+
+    <div class="piv-tools">
+      <a class="btn-header-link" href="../portail-gems/index.html" title="Ouvrir le Portail des Gems Gemini &amp; Copilot CSSMB">Portail Gems &amp; Copilot ↗</a>
+      <a class="btn-header-link" href="../index.html" title="Retour à l'accueil du dépôt">Accueil</a>
+      <button type="button" class="icon-btn" data-action="open-about" title="À propos de l'architecture Data-First et de la méthodologie" aria-label="À propos">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== ONGLET 1 : ÉTUDES DU PARTENARIAT UQAM ==================== -->
+  <section id="tab-fiches" class="tab-panel is-active" role="tabpanel">
+    <div class="workbench">
+      <aside class="filter-rail" aria-label="Filtres des études UQAM">
+        <div class="rail-header">
+          <h2>Filtres PFEQ &amp; Devis</h2>
+          <button type="button" id="resetFichesBtn" class="btn-text-sm" data-action="reset-fiches" hidden>Réinitialiser</button>
+        </div>
+
+        <div class="rail-group">
+          <label for="fSearch" class="rail-label">Recherche plein texte</label>
+          <div class="input-clear-wrap">
+            <input type="search" id="fSearch" class="rail-input" placeholder="Ex. P2526-38, concentration, Newton, QCM010…" autocomplete="off">
+            <button type="button" id="clearFSearch" class="mini-clear" data-action="clear-f-search" hidden>&times;</button>
+          </div>
+          <label class="inline-check">
+            <input type="checkbox" id="fFullTextChk">
+            <span>Inclure les transcrits vidéo complets</span>
+          </label>
+        </div>
+
+        <div class="rail-group">
+          <div class="rail-label-row">
+            <span class="rail-label">Programme MEQ (10 parcours)</span>
+          </div>
+          <div id="fProgChips" class="chip-grid" role="group" aria-label="Filtrer par programme MEQ"></div>
+          <label class="inline-check">
+            <input type="checkbox" id="fProgCompatChk">
+            <span>Inclure programmes compatibles via la PDA</span>
+          </label>
+        </div>
+
+        <div class="rail-group">
+          <label for="fUnivSelect" class="rail-label">Univers PFEQ</label>
+          <select id="fUnivSelect" class="rail-select">
+            <option value="">Tous les univers</option>
+            <option value="Univers matériel">Univers matériel</option>
+            <option value="Univers vivant">Univers vivant</option>
+            <option value="Terre et espace">Terre et espace</option>
+            <option value="Univers technologique">Univers technologique</option>
+            <option value="Nature des sciences / Démarche">Nature des sciences / Démarche</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="fDevisSelect" class="rail-label">Devis méthodologique (corrigé)</label>
+          <select id="fDevisSelect" class="rail-select">
+            <option value="">Tous les devis</option>
+            <option value="Quasi-expérimental comparatif (inter-groupes)">Quasi-expérimental comparatif (inter-groupes)</option>
+            <option value="Pré-expérimental (pré/post sans groupe témoin)">Pré-expérimental (pré/post groupe unique)</option>
+            <option value="Recherche-développement">Recherche-développement</option>
+            <option value="Diagnostique">Diagnostique transversal / ponctuel</option>
+            <option value="Non précisé">Non précisé</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="fFiabSelect" class="rail-label">Fiabilité des données sources</label>
+          <select id="fFiabSelect" class="rail-select">
+            <option value="">Toutes les sources (102)</option>
+            <option value="Rapport écrit + présentation">Rapport écrit vérifié (11)</option>
+            <option value="Vidéo + diapositives (sous-titres auto)">Vidéo + diapositives (ASR corrigé)</option>
+            <option value="Sous-titres auto seuls (à valider)">Sous-titres auto seuls (prudence)</option>
+          </select>
+        </div>
+
+        <div class="rail-row-2">
+          <div class="rail-group">
+            <label for="fStratSelect" class="rail-label">Stratégie didactique</label>
+            <select id="fStratSelect" class="rail-select">
+              <option value="">Toutes</option>
+              <option value="poe">POE / Obstacles</option>
+              <option value="dialogique">Approche dialogique</option>
+              <option value="refutation">Texte de réfutation</option>
+              <option value="demonstration">Démonstration (conflit)</option>
+              <option value="metacognitive">Métacognition</option>
+            </select>
+          </div>
+          <div class="rail-group">
+            <label for="fStratMode" class="rail-label">Portée stratégie</label>
+            <select id="fStratMode" class="rail-select">
+              <option value="mise">Mise en œuvre</option>
+              <option value="all">Mise en œuvre + suggérée</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rail-row-2">
+          <div class="rail-group">
+            <label for="fPersistSelect" class="rail-label">Résistance post-test</label>
+            <select id="fPersistSelect" class="rail-select">
+              <option value="">Toutes</option>
+              <option value="REDUCTION_OBSERVEE">Réduction observée</option>
+              <option value="FORTE_RESISTANCE">Forte résistance</option>
+              <option value="DIAGNOSTIC_SANS_POST">Diagnostic seul</option>
+              <option value="MIXTE_OU_PARTIELLE">Mixte / partielle</option>
+            </select>
+          </div>
+          <div class="rail-group">
+            <label for="fAnneeSelect" class="rail-label">Colloque</label>
+            <select id="fAnneeSelect" class="rail-select">
+              <option value="">Toutes années</option>
+              <option value="2025-2026">2025-2026</option>
+              <option value="2024-2025">2024-2025</option>
+              <option value="2023-2024">2023-2024</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rail-group">
+          <label for="fMilieuSelect" class="rail-label">Milieu scolaire (CSS / Collège)</label>
+          <select id="fMilieuSelect" class="rail-select">
+            <option value="">Tous les milieux</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="fSortSelect" class="rail-label">Trier par</label>
+          <select id="fSortSelect" class="rail-select">
+            <option value="annee-desc">Année (plus récente) puis code</option>
+            <option value="n-desc">Effectif N élèves (décroissant)</option>
+            <option value="id-asc">Identifiant (A → Z)</option>
+            <option value="titre-asc">Titre (A → Z)</option>
+          </select>
+        </div>
+      </aside>
+
+      <main class="explorer-content">
+        <div class="content-topbar">
+          <div class="kpi-strip" id="fichesKpis"></div>
+          <div class="topbar-actions">
+            <button type="button" class="btn-outline" data-action="export-fiches-csv">Exporter sélection (CSV)</button>
+          </div>
+        </div>
+
+        <div id="activeCrossFilterBar" class="cross-filter-banner" hidden>
+          <span id="activeCrossFilterText"></span>
+          <button type="button" class="btn-text-sm" data-action="clear-cross-filter">Retirer ce ciblage</button>
+        </div>
+
+        <div id="fichesList" class="card-stack"></div>
+        <nav id="fichesPagination" class="pagination-bar" aria-label="Pagination des études"></nav>
+      </main>
+    </div>
+  </section>
+
+  <!-- ==================== ONGLET 2 : CONCEPTIONS UNIFIÉES (BSCS + QC) ==================== -->
+  <section id="tab-conceptions" class="tab-panel" role="tabpanel" hidden>
+    <div class="workbench">
+      <aside class="filter-rail" aria-label="Filtres du référentiel de conceptions">
+        <div class="rail-header">
+          <h2>Filtres Conceptions</h2>
+          <button type="button" id="resetMcBtn" class="btn-text-sm" data-action="reset-mc" hidden>Réinitialiser</button>
+        </div>
+
+        <div class="rail-group">
+          <label for="mcSearch" class="rail-label">Recherche plein texte</label>
+          <div class="input-clear-wrap">
+            <input type="search" id="mcSearch" class="rail-input" placeholder="Ex. QCT006, liaison, poulie, solvant, PTM010, M-023…" autocomplete="off">
+            <button type="button" id="clearMcSearch" class="mini-clear" data-action="clear-mc-search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <div class="rail-group">
+          <label for="mcSourceSelect" class="rail-label">Source scientifique</label>
+          <select id="mcSourceSelect" class="rail-select">
+            <option value="">Toutes les entrées maîtres (777)</option>
+            <option value="PPRIMS_ALL">Tous les P-prims &amp; Inventaires CI (65)</option>
+            <option value="DF1_PPRIMS">df1 — P-prims généraux diSessa/Minstrell (33)</option>
+            <option value="DF2_GENIE_CHIMIE_BIO">df2 — Génie, Chimie &amp; Biologie CI (32)</option>
+            <option value="QC_EXT">Extension Québec PFEQ/Techno (56)</option>
+            <option value="UQAM_LINKED">Documentées dans une étude UQAM</option>
+            <option value="BSCS_AAAS">Catalogue AAAS / BSCS (656)</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="mcStatutPfeqSelect" class="rail-label">Statut d'ancrage PFEQ (déterministe)</label>
+          <select id="mcStatutPfeqSelect" class="rail-select">
+            <option value="">Tous les statuts</option>
+            <option value="COUVERT">COUVERT — Prescrit dans la PDA secondaire</option>
+            <option value="PARTIEL">PARTIEL — Prérequis qualitatif seulement</option>
+            <option value="HORS_PFEQ_SEC">HORS_PFEQ_SEC — Collégial / Génie (PDA vide)</option>
+            <option value="TRANSVERSAL_NON_PRESCRIT">TRANSVERSAL — Sans concept PDA unique (PDA vide)</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="mcDomainSelect" class="rail-label">Univers / Domaine PFEQ</label>
+          <select id="mcDomainSelect" class="rail-select">
+            <option value="">Tous les domaines</option>
+            <option value="Univers matériel">Univers matériel</option>
+            <option value="Univers vivant">Univers vivant</option>
+            <option value="Terre et espace">Terre et espace</option>
+            <option value="Univers technologique">Univers technologique (QC)</option>
+            <option value="Nature des sciences">Nature des sciences &amp; Démarche</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="mcTopicSelect" class="rail-label">Thème scientifique ou technologique</label>
+          <select id="mcTopicSelect" class="rail-select">
+            <option value="">Tous les thèmes</option>
+          </select>
+        </div>
+
+        <div class="rail-row-2">
+          <div class="rail-group">
+            <label for="mcProgSelect" class="rail-label">Programme PFEQ</label>
+            <select id="mcProgSelect" class="rail-select">
+              <option value="">Tous (10)</option>
+            </select>
+          </div>
+          <div class="rail-group">
+            <label for="mcDiffSelect" class="rail-label">Difficulté épreuves QC</label>
+            <select id="mcDiffSelect" class="rail-select">
+              <option value="">Toutes</option>
+              <option value="Très difficile">Très difficile</option>
+              <option value="Moyennement difficile">Moyennement difficile</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rail-row-2">
+          <div class="rail-group">
+            <label for="mcPrevSelect" class="rail-label">Prévalence AAAS</label>
+            <select id="mcPrevSelect" class="rail-select">
+              <option value="0">Toutes</option>
+              <option value="20">≥ 20 %</option>
+              <option value="30">≥ 30 %</option>
+              <option value="40">≥ 40 %</option>
+            </select>
+          </div>
+          <div class="rail-group">
+            <label for="mcSortSelect" class="rail-label">Trier par</label>
+            <select id="mcSortSelect" class="rail-select">
+              <option value="uqam-desc">Études UQAM liées (décroissant)</option>
+              <option value="prev-desc">Prévalence AAAS (décroissant)</option>
+              <option value="code-asc">Code (A → Z)</option>
+            </select>
+          </div>
+        </div>
+      </aside>
+
+      <main class="explorer-content">
+        <div class="content-topbar">
+          <div class="kpi-strip" id="mcKpis"></div>
+          <div class="topbar-actions">
+            <button type="button" class="btn-outline" data-action="export-mc-csv">Exporter conceptions (CSV)</button>
+          </div>
+        </div>
+
+        <div id="mcList" class="card-stack"></div>
+        <nav id="mcPagination" class="pagination-bar" aria-label="Pagination des conceptions"></nav>
+      </main>
+    </div>
+  </section>
+
+  <!-- ==================== ONGLET 3 : ANCRAGE PDA (810 MANIFESTATIONS) ==================== -->
+  <section id="tab-pda" class="tab-panel" role="tabpanel" hidden>
+    <div class="workbench">
+      <aside class="filter-rail" aria-label="Filtres de la PDA">
+        <div class="rail-header">
+          <h2>Filtres PDA MEQ</h2>
+          <button type="button" id="resetPdaBtn" class="btn-text-sm" data-action="reset-pda" hidden>Réinitialiser</button>
+        </div>
+
+        <div class="rail-group">
+          <label for="pdaSearch" class="rail-label">Recherche manifestation / concept</label>
+          <div class="input-clear-wrap">
+            <input type="search" id="pdaSearch" class="rail-input" placeholder="Ex. guidage, liaison, concentration, U = RI, PDA-…" autocomplete="off">
+            <button type="button" id="clearPdaSearch" class="mini-clear" data-action="clear-pda-search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <div class="rail-group">
+          <label for="pdaProgSelect" class="rail-label">Programme MEQ</label>
+          <select id="pdaProgSelect" class="rail-select">
+            <option value="">Tous les programmes (10)</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="pdaStatutSelect" class="rail-label">Statut officiel MEQ</label>
+          <select id="pdaStatutSelect" class="rail-select">
+            <option value="">Tous les statuts</option>
+            <option value="Planifié (→)">Planifié (→) — En apprentissage</option>
+            <option value="Maîtrisé (★)">Maîtrisé (★) — Fin d'année</option>
+            <option value="Réutilisé (grisé)">Réutilisé (■ grisé)</option>
+          </select>
+        </div>
+
+        <div class="rail-group">
+          <label for="pdaUnivSelect" class="rail-label">Univers PFEQ</label>
+          <select id="pdaUnivSelect" class="rail-select">
+            <option value="">Tous les univers (4)</option>
+            <option value="Univers technologique">Univers technologique (190)</option>
+            <option value="Univers matériel">Univers matériel (375)</option>
+            <option value="Univers vivant">Univers vivant (153)</option>
+            <option value="Terre et espace">Terre et espace (92)</option>
+          </select>
+        </div>
+
+        <div class="rail-row-2">
+          <div class="rail-group">
+            <label for="pdaTypeSelect" class="rail-label">Type de savoir</label>
+            <select id="pdaTypeSelect" class="rail-select">
+              <option value="">Tous</option>
+              <option value="Connaissances">Connaissances</option>
+              <option value="Techniques">Techniques</option>
+              <option value="Stratégies">Stratégies</option>
+            </select>
+          </div>
+          <div class="rail-group">
+            <label for="pdaBloomSelect" class="rail-label">Niveau Bloom</label>
+            <select id="pdaBloomSelect" class="rail-select">
+              <option value="">Tous</option>
+              <option value="Mémoriser">Mémoriser</option>
+              <option value="Comprendre">Comprendre</option>
+              <option value="Appliquer">Appliquer</option>
+              <option value="Analyser">Analyser</option>
+              <option value="Évaluer">Évaluer</option>
+              <option value="Créer">Créer</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="rail-group">
+          <label for="pdaLinkMode" class="rail-label">Couverture Conceptions / UQAM</label>
+          <select id="pdaLinkMode" class="rail-select">
+            <option value="all">Toutes les manifestations (810)</option>
+            <option value="mc">Avec conceptions liées (BSCS + QC)</option>
+            <option value="qc-only">Nouvellement couvertes par Extension QC</option>
+            <option value="uqam">Avec études UQAM liées</option>
+            <option value="hard">Ciblées « Très difficiles » (CSSPI)</option>
+          </select>
+        </div>
+      </aside>
+
+      <main class="explorer-content">
+        <div class="content-topbar">
+          <div class="kpi-strip" id="pdaKpis"></div>
+          <div class="topbar-actions">
+            <button type="button" class="btn-outline" data-action="export-pda-csv">Exporter sélection PDA (CSV)</button>
+          </div>
+        </div>
+
+        <div class="legend-inline">
+          <span class="leg-chip leg-plan">→ Planifié</span>
+          <span class="leg-chip leg-mait">★ Maîtrisé</span>
+          <span class="leg-chip leg-reut">■ Réutilisé</span>
+          <span class="leg-sep">|</span>
+          <span class="leg-note">Cliquez sur un code conception ou une fiche UQAM pour inspecter directement les preuves empiriques.</span>
+        </div>
+
+        <div id="pdaList" class="card-stack"></div>
+        <nav id="pdaPagination" class="pagination-bar" aria-label="Pagination PDA"></nav>
+      </main>
+    </div>
+  </section>
+
+  <!-- ==================== ONGLET 4 : MATRICE & AUDIT DE REFACTORING ==================== -->
+  <section id="tab-stats" class="tab-panel" role="tabpanel" hidden>
+    <div class="stats-dashboard" id="statsDashboard"></div>
+  </section>
+
+  <!-- ==================== MODALE DOSSIER COMPLET D'UNE ÉTUDE ==================== -->
+  <dialog id="ficheModal" class="detail-dialog" aria-labelledby="ficheModalTitle">
+    <div class="modal-head">
+      <div>
+        <div id="ficheModalBadges" class="badge-row"></div>
+        <h2 id="ficheModalTitle" class="modal-title"></h2>
+        <p id="ficheModalMeta" class="modal-sub"></p>
+      </div>
+      <button type="button" class="icon-btn" data-action="close-fiche-modal" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="subtab-bar" role="tablist">
+      <button type="button" class="subtab-btn is-active" data-action="switch-modal-tab" data-mtab="synthese">Fiche structurée &amp; PDA</button>
+      <button type="button" class="subtab-btn" data-action="switch-modal-tab" data-mtab="transcrit">Récit horodaté [mm:ss]</button>
+      <button type="button" class="subtab-btn" data-action="switch-modal-tab" data-mtab="audit">Audit des sources &amp; APA</button>
+    </div>
+
+    <div id="ficheModalBody" class="modal-body-scroll"></div>
+
+    <div class="modal-foot">
+      <div id="ficheModalLinks" class="modal-ext-links"></div>
+      <button type="button" class="btn-outline" data-action="close-fiche-modal">Fermer</button>
+    </div>
+  </dialog>
+
+  <!-- ==================== MODALE À PROPOS ==================== -->
+  <dialog id="aboutModal" class="detail-dialog" aria-labelledby="aboutModalTitle">
+    <div class="modal-head">
+      <h2 id="aboutModalTitle" class="modal-title">Architecture Data-First — Refactoring Partenariat UQAM × BSCS × PDA</h2>
+      <button type="button" class="icon-btn" data-action="close-about" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body-scroll prose-block">
+      <p>
+        Cet observatoire remplace l'ancien fichier monolithique HTML de 21 947 lignes par une architecture modulaire
+        <strong>100 % hors ligne (<code>file://</code>)</strong> adossée à un entrepôt relationnel de fichiers CSV vérifiés (encodage UTF-8 BOM, séparateur <code>;</code>).
+      </p>
+      <h3>Principales améliorations scientifiques et techniques</h3>
+      <ul>
+        <li><strong>Ancrage PFEQ/PDA complet (10 programmes MEQ)</strong> : Liaison déterministe aux 810 manifestations atomiques officielles (incluant <code>SE-4e</code>, <code>Chimie</code> et <code>Physique</code> 5e sec., ainsi que les statuts <code>Planifié →</code>, <code>Maîtrisé ★</code> et <code>Réutilisé ■</code>).</li>
+        <li><strong>Fusion BSCS (656) + Extension Québec (56)</strong> : Les conceptions redondantes ont été rattachées aux codes internationaux AAAS/BSCS, tandis que 56 codes canoniques québécois (<code>QCT*</code>, <code>QCM*</code>, <code>QCV*</code>, <code>QCE*</code>, <code>QCD*</code>) couvrent l'<strong>Univers technologique</strong>, l'électricité, les solutions/pH et la cinématique, portant la couverture PDA de 181 à <strong>327 manifestations</strong>.</li>
+        <li><strong>Rigueur méthodologique et transparence des sources</strong> : Distinction explicite entre devis <em>pré-expérimental à groupe unique (sans témoin)</em> et devis <em>quasi-expérimental comparatif</em>, et signalement visuel des fiches issues uniquement de sous-titres automatiques Panopto.</li>
+      </ul>
+    </div>
+    <div class="modal-foot">
+      <span>Conforme Charte graphique du Québec &amp; Loi 25 (zéro serveur tiers)</span>
+      <button type="button" class="btn-outline" data-action="close-about">Fermer</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data_partenariat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

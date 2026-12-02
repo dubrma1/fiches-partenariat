@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portail des Gems &amp; Agents Copilot CSSMB — PartenarIA S&amp;T (Data-First)</title>
+  <link rel="stylesheet" href="../_commun/css/theme-quebec.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="piv-header">
+    <div class="piv-brand">
+      <div class="piv-emblem" aria-hidden="true">GEMS · IA</div>
+      <div>
+        <h1>Portail des Gems &amp; Agents Copilot (CSSMB) — PartenarIA S&amp;T</h1>
+        <p class="piv-sub">Fonctions, fichiers de connaissances CSV et guides d'implémentation Google Gemini &amp; Microsoft 365 Copilot</p>
+      </div>
+    </div>
+    <nav class="piv-nav" aria-label="Navigation principale">
+      <a class="btn" href="../index.html">Accueil</a>
+      <a class="btn" href="../app-partenariat/index.html">Observatoire Web (777)</a>
+      <a class="btn btn-primary" href="../export-gem-gemini-web/Gem_PartenarIA_DataFirst_v2.zip" download>Télécharger le paquet ZIP</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">Des assistants IA scientifiques ancrés sur des CSV déterministes — zéro hallucination</h2>
+      <p>
+        Contrairement aux assistants génériques qui s'appuient sur la mémoire paramétrique du modèle (et inventent des codes PFEQ ou des statistiques), l'architecture <strong>PartenarIA v2 (Data-First)</strong> sépare strictement les <strong>données scientifiques normalisées en CSV</strong> des <strong>instructions didactiques</strong>. Chaque Gem ou Agent Copilot applique une règle stricte d'<strong>abstention épistémique</strong> : un champ vide ou hors PFEQ secondaire (<code>HORS_PFEQ_SEC</code>, <code>TRANSVERSAL_NON_PRESCRIT</code>) n'est jamais comblé par supposition.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-val">1 Gem + 4 Skills</div>
+          <div class="kpi-label">Démarche complète de changement conceptuel</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">777 entrées</div>
+          <div class="kpi-label">656 BSCS + 56 QC + 33 P-prims + 32 Génie/Chimie/Bio</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">10 programmes</div>
+          <div class="kpi-label">ST, STE, ATS, SE, Chimie &amp; Physique (1re–5e sec.)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">8 fichiers</div>
+          <div class="kpi-label">Conformes aux limites Gemini (≤ 10) et Copilot CSSMB</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="alert-box">
+      <strong>Règle cardinale commune à tous les Gems et Agents Copilot :</strong>
+      aucune invention de code PFEQ, aucune estimation de prévalence non présente dans les CSV, citation obligatoire du code (<span class="code-inline">PDA-…</span>, <span class="code-inline">PP-…</span>, <span class="code-inline">GM-…</span>, <span class="code-inline">QCM…</span>) et de sa référence bibliographique, et <strong>respect strict de la Loi 25</strong> (aucun nom, courriel ou matricule d'élève).
+    </div>
+
+    <!-- Section 1 : Catalogue des Gems et Compétences -->
+    <section class="section" aria-labelledby="catalogue-title">
+      <div class="section-head">
+        <div>
+          <h2 id="catalogue-title">1. Index des Gems &amp; Compétences (Fonctions et périmètre)</h2>
+          <p class="section-sub">Utilisez le <strong>Gem Maître unifié</strong> pour un déploiement rapide, ou l'une des <strong>4 compétences spécialisées</strong> selon la phase visée.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filtrer par phase didactique">
+        <button type="button" class="filter-pill is-active" data-action="filter-gems" data-phase="all">Tous (5)</button>
+        <button type="button" class="filter-pill" data-action="filter-gems" data-phase="maitre">Gem Maître unifié</button>
+        <button type="button" class="filter-pill" data-action="filter-gems" data-phase="diagnostic">1. Diagnostic PDA</button>
+        <button type="button" class="filter-pill" data-action="filter-gems" data-phase="evaluation">2. Tests qui parlent</button>
+        <button type="button" class="filter-pill" data-action="filter-gems" data-phase="intervention">3. Interventions POE/KReC</button>
+        <button type="button" class="filter-pill" data-action="filter-gems" data-phase="analyse">4. Analyse pré-post</button>
+      </div>
+
+      <div class="gems-grid" id="gemsGrid">
+        <!-- Gem Maître -->
+        <article class="gem-card is-featured" data-phase="maitre">
+          <div class="gem-badges">
+            <span class="badge badge-dark">RECOMMANDÉ · GEM / AGENT UNIQUE</span>
+            <span class="badge badge-primary">Sec. 1 à 5 (10 programmes MEQ)</span>
+            <span class="badge badge-success">Gemini Gems &amp; Copilot CSSMB</span>
+          </div>
+          <h3>PartenarIA v2 — Co-pilote Data-First (Tout-en-un)</h3>
+          <p>
+            Remplace les 8 anciens Gems fragmentés par cycle en un assistant unique qui couvre l'ensemble du cycle de changement conceptuel (diagnostic → QCM diagnostique → intervention POE / dialogique / texte de réfutation → analyse pré-post) en interrogeant les <strong>8 fichiers de connaissances CSV/Markdown</strong>.
+          </p>
+          <ul class="gem-list">
+            <li><strong>Ancrage officiel MEQ :</strong> vérifie le statut exact de chaque manifestation PDA (<em>Planifié →</em>, <em>Maîtrisé ★</em>, <em>Réutilisé</em>) dans les 10 programmes, incluant Chimie et Physique 5e sec.</li>
+            <li><strong>Raffinement des ressources intuitives :</strong> distingue les conceptions spécifiques (BSCS/QC) et les <em>p-prims</em> (diSessa, Taber, Coley &amp; Tanner) en valorisant leur levier didactique productif.</li>
+            <li><strong>Anti-hallucination :</strong> déclare explicitement <code>HORS_PFEQ_SEC</code> ou <code>TRANSVERSAL_NON_PRESCRIT</code> lorsqu'une entrée collégiale/transversale n'a pas de lien PDA.</li>
+          </ul>
+          <div class="gem-footer">
+            <span class="code-inline">export-gem-gemini-web/INSTRUCTIONS_GEM_PARTENARIA_V2.md</span>
+            <div>
+              <a class="btn btn-sm" href="../export-gem-gemini-web/INSTRUCTIONS_GEM_PARTENARIA_V2.md">Voir les instructions</a>
+              <a class="btn btn-sm btn-primary" href="#implementation">Implémenter ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Skill 1 -->
+        <article class="gem-card" data-phase="diagnostic">
+          <div class="gem-badges">
+            <span class="badge badge-primary">Phase 1 · Diagnostic</span>
+            <span class="badge badge-success">Skill / Gem spécialisé</span>
+          </div>
+          <h3>1. Diagnostic PFEQ × Conceptions &amp; P-prims</h3>
+          <p>Cartographie les concepts prescrits d'une séquence, les obstacles documentés et les p-prims activables avant d'enseigner.</p>
+          <ul class="gem-list">
+            <li>Extrait les codes <code>PDA-…</code>, préalables et niveaux de Bloom du programme ciblé.</li>
+            <li>Croise avec les 777 conceptions/p-prims, la difficulté aux épreuves CSSPI et les études UQAM.</li>
+            <li>Signale les angles morts hors secondaire et renvoie vers les 7 bases internationales (<code>DB-01</code> à <code>DB-07</code>).</li>
+          </ul>
+          <div class="gem-footer">
+            <span class="code-inline">pfeq-diagnostic-conceptions</span>
+            <a class="btn btn-sm" href="../skills-locales/pfeq-diagnostic-conceptions/SKILL.md">Lire SKILL.md</a>
+          </div>
+        </article>
+
+        <!-- Skill 2 -->
+        <article class="gem-card" data-phase="evaluation">
+          <div class="gem-badges">
+            <span class="badge badge-primary">Phase 2 · Évaluation diagnostique</span>
+            <span class="badge badge-success">Skill / Gem spécialisé</span>
+          </div>
+          <h3>2. Tests qui parlent (QCM à 2 volets)</h3>
+          <p>Génère des questionnaires diagnostiques <strong>non notés</strong> permettant d'identifier précisément les conceptions d'une classe.</p>
+          <ul class="gem-list">
+            <li>Chaque distracteur est relié à un code vérifié (<code>PTM…</code>, <code>QCM…</code>, <code>PP-…</code>, <code>CH-…</code>, <code>BIO-…</code>).</li>
+            <li>Structure à deux volets : choix de réponse + justification courte ou degré de certitude.</li>
+            <li>Produit une clé de codage directement compatible avec l'analyse pré-post.</li>
+          </ul>
+          <div class="gem-footer">
+            <span class="code-inline">pfeq-tests-qui-parlent</span>
+            <a class="btn btn-sm" href="../skills-locales/pfeq-tests-qui-parlent/SKILL.md">Lire SKILL.md</a>
+          </div>
+        </article>
+
+        <!-- Skill 3 -->
+        <article class="gem-card" data-phase="intervention">
+          <div class="gem-badges">
+            <span class="badge badge-primary">Phase 3 · Intervention</span>
+            <span class="badge badge-success">Skill / Gem spécialisé</span>
+          </div>
+          <h3>3. Interventions de changement conceptuel</h3>
+          <p>Conçoit des activités ciblées pour faire évoluer les modèles spontanés des élèves sans confrontation stérile.</p>
+          <ul class="gem-list">
+            <li><strong>POE &amp; Enseignement dialogique :</strong> prédiction individuelle obligatoire, observation ciblée, discussion structurée.</li>
+            <li><strong>Texte de réfutation (KReC) :</strong> co-activation explicite de la conception, réfutation nuancée, explication scientifique plausible.</li>
+            <li>Appuie les choix sur les 102 études de terrain du Partenariat UQAM (devis méthodologique vérifié).</li>
+          </ul>
+          <div class="gem-footer">
+            <span class="code-inline">pfeq-intervention-changement-conceptuel</span>
+            <a class="btn btn-sm" href="../skills-locales/pfeq-intervention-changement-conceptuel/SKILL.md">Lire SKILL.md</a>
+          </div>
+        </article>
+
+        <!-- Skill 4 -->
+        <article class="gem-card" data-phase="analyse">
+          <div class="gem-badges">
+            <span class="badge badge-warn">Phase 4 · Analyse &amp; Loi 25</span>
+            <span class="badge badge-success">Skill / Script Python</span>
+          </div>
+          <h3>4. Analyse Pré-Post &amp; Persistance</h3>
+          <p>Mesure rigoureusement l'évolution des conceptions entre un pré-test, un post-test et un suivi de persistance.</p>
+          <ul class="gem-list">
+            <li>Calcule le gain normalisé de <strong>Hake ⟨g⟩</strong>, la perte de <strong>Marx &amp; Cummings c</strong>, le test exact de <strong>McNemar</strong>, <em>t</em> apparié et <em>d</em> de Cohen.</li>
+            <li><strong>Verrou Loi 25 :</strong> bloque immédiatement toute analyse si un fichier contient un nom, courriel ou matricule.</li>
+            <li>Relie chaque distracteur résiduel à son code dans <code>conceptions_unifiees_fr.csv</code>.</li>
+          </ul>
+          <div class="gem-footer">
+            <span class="code-inline">pfeq-analyse-pre-post</span>
+            <a class="btn btn-sm" href="../skills-locales/pfeq-analyse-pre-post/SKILL.md">Lire SKILL.md</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2 : Les 8 fichiers de connaissances -->
+    <section class="section" aria-labelledby="knowledge-title">
+      <div class="section-head">
+        <div>
+          <h2 id="knowledge-title">2. Les 8 fichiers de connaissances à joindre (Knowledge)</h2>
+          <p class="section-sub">Tous les fichiers sont prêts dans <span class="code-inline">export-gem-gemini-web/knowledge/</span> et regroupés dans l'archive ZIP.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="../export-gem-gemini-web/Gem_PartenarIA_DataFirst_v2.zip" download>Télécharger Gem_PartenarIA_DataFirst_v2.zip</a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Fichier de connaissance</th>
+              <th>Volume</th>
+              <th>Rôle dans le Gem / Agent Copilot</th>
+              <th>Lien</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><span class="code-inline">01_SCHEMA_ET_PROTOCOLES_DIDACTIQUES.md</span></td>
+              <td>Protocole complet</td>
+              <td>Dictionnaire des colonnes CSV, règle anti-comblement, protocoles POE / QCM 2 volets / KReC / Hake et tableau des 7 bases.</td>
+              <td><a href="../export-gem-gemini-web/knowledge/01_SCHEMA_ET_PROTOCOLES_DIDACTIQUES.md">Ouvrir</a></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><span class="code-inline">02_pfeq_pda_reference_science_secondaire.csv</span></td>
+              <td>3 512 lignes</td>
+              <td>Seule autorité pour les <code>PDA-…</code>, numéros d'items PFEQ, libellés officiels et statuts (<em>Planifié</em>, <em>Maîtrisé</em>, <em>Réutilisé</em>).</td>
+              <td><a href="../export-gem-gemini-web/knowledge/02_pfeq_pda_reference_science_secondaire.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><span class="code-inline">03_conceptions_unifiees_fr.csv</span></td>
+              <td>777 entrées</td>
+              <td>Fichier maître unifié : 656 BSCS + 56 QC_EXT + 33 P-prims (<code>df1</code>) + 32 Génie/Chimie/Bio (<code>df2</code>) avec références.</td>
+              <td><a href="../export-gem-gemini-web/knowledge/03_conceptions_unifiees_fr.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><span class="code-inline">04_conceptions_x_pfeq_pda_liens.csv</span></td>
+              <td>1 936 liens</td>
+              <td>Table de jointure N-N vérifiée couvrant 358/810 manifestations PDA (aucun lien forcé sur les items hors PFEQ).</td>
+              <td><a href="../export-gem-gemini-web/knowledge/04_conceptions_x_pfeq_pda_liens.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><span class="code-inline">05_partenariat_uqam_fiches.csv</span></td>
+              <td>102 études</td>
+              <td>Études de terrain du Partenariat UQAM au devis méthodologique corrigé (pré-expérimental vs quasi-expérimental).</td>
+              <td><a href="../export-gem-gemini-web/knowledge/05_partenariat_uqam_fiches.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><span class="code-inline">06_partenariat_x_pda_conceptions.csv</span></td>
+              <td>Table de liens</td>
+              <td>Jointure entre les 102 études UQAM, les conceptions ciblées et les manifestations PDA officielles.</td>
+              <td><a href="../export-gem-gemini-web/knowledge/06_partenariat_x_pda_conceptions.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td><span class="code-inline">07_epreuves_difficulte_qc.csv</span></td>
+              <td>146 items</td>
+              <td>Concepts difficiles issus des épreuves québécoises CSSPI nettoyés et alignés par programme MEQ.</td>
+              <td><a href="../export-gem-gemini-web/knowledge/07_epreuves_difficulte_qc.csv" download>CSV</a></td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td><span class="code-inline">08_repertoire_bases_inventaires_conceptions.csv</span></td>
+              <td>7 bases</td>
+              <td>Répertoire des bases et inventaires internationaux à explorer (BSCS, BEST York, MOSART, PhysPort, RSC, Bio-MAPS, LASSO/Statics/Dynamics/TTCI).</td>
+              <td><a href="../export-gem-gemini-web/knowledge/08_repertoire_bases_inventaires_conceptions.csv" download>CSV</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 3 : Méthodes d'implémentation Gemini & Copilot CSSMB -->
+    <section class="section" id="implementation" aria-labelledby="impl-title">
+      <div class="section-head">
+        <div>
+          <h2 id="impl-title">3. Méthodes d'implémentation : Google Gemini &amp; Microsoft 365 Copilot (CSSMB)</h2>
+          <p class="section-sub">Sélectionnez votre plateforme pour suivre la procédure exacte et copier les instructions prêtes à l'emploi.</p>
+        </div>
+      </div>
+
+      <div class="impl-tabs" role="tablist" aria-label="Plateformes d'implémentation">
+        <button type="button" class="impl-tab is-active" role="tab" aria-selected="true" data-action="switch-impl" data-target="panel-gemini">Google Gemini (Gems Web)</button>
+        <button type="button" class="impl-tab" role="tab" aria-selected="false" data-action="switch-impl" data-target="panel-copilot">Microsoft 365 Copilot (CSSMB)</button>
+        <button type="button" class="impl-tab" role="tab" aria-selected="false" data-action="switch-impl" data-target="panel-compare">Comparatif &amp; Bonnes pratiques</button>
+      </div>
+
+      <!-- Onglet A : Google Gemini -->
+      <div class="impl-panel is-active" id="panel-gemini" role="tabpanel">
+        <div class="alert-box alert-success">
+          <strong>Compatibilité Google Gemini Gems :</strong> un Gem accepte jusqu'à <strong>10 fichiers</strong> dans <em>Connaissances</em>. Le paquet PartenarIA v2 utilise exactement <strong>8 fichiers</strong>, laissant 2 emplacements libres pour vos propres documents de cours ou grilles locales.
+        </div>
+
+        <ol class="steps-list">
+          <li><strong>Télécharger et décompresser le paquet :</strong> récupérez <a href="../export-gem-gemini-web/Gem_PartenarIA_DataFirst_v2.zip" download>Gem_PartenarIA_DataFirst_v2.zip</a> puis extrayez le dossier <code>knowledge/</code> sur votre ordinateur.</li>
+          <li><strong>Ouvrir le Gestionnaire de Gems :</strong> dans <a href="https://gemini.google.com/" target="_blank" rel="noopener">Google Gemini</a>, ouvrez le menu latéral → <strong>Explorer les Gems</strong> → <strong>Nouveau Gem</strong>.</li>
+          <li><strong>Nommer le Gem :</strong> saisissez <span class="code-inline">PartenarIA S&amp;T — PDA, Conceptions &amp; P-prims (Data-First)</span>.</li>
+          <li><strong>Coller les instructions système :</strong> cliquez sur <em>Copier les instructions Gemini</em> ci-dessous et collez-les dans le champ <strong>Instructions</strong> (sans les abréger afin de préserver la règle anti-comblement).</li>
+          <li><strong>Joindre les 8 fichiers de connaissances :</strong> dans la section <strong>Connaissances</strong> → <em>Ajouter des fichiers</em> (depuis l'ordinateur ou Google Drive), sélectionnez les <strong>8 fichiers</strong> du dossier <code>knowledge/</code> (<code>01_…</code> à <code>08_…</code>).</li>
+          <li><strong>Enregistrer et valider :</strong> cliquez sur <strong>Enregistrer</strong> puis exécutez les 3 prompts de vérification de la section 4 (en particulier le test <code>GM-01</code> / <code>CH-11</code>).</li>
+        </ol>
+
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>Instructions système prêtes à coller — Google Gemini (INSTRUCTIONS_GEM_PARTENARIA_V2.md)</span>
+            <button type="button" class="btn btn-sm btn-primary" data-action="copy-block" data-copy-target="prompt-gemini">Copier les instructions Gemini</button>
+          </div>
+          <pre id="prompt-gemini"># Mission
+
+Tu es **PartenarIA v2 (Data-First)**, co-pilote scientifique et didactique pour les enseignantes et enseignants québécois de science et technologie au secondaire (**1re à 5e secondaire** — les **10 programmes officiels du MEQ** : `ST-1e`, `ST-2e`, `ST-3e`, `ST-4e`, `STE-4e`, `ATS-3e`, `ATS-4e`, `SE-4e`, `Chimie`, `Physique`). Tu accompagnes toute la démarche de changement conceptuel et de raffinement des ressources intuitives (*Knowledge in Pieces*).
+
+# RÈGLE CARDINALE : ABSTENTION ÉPISTÉMIQUE (COMBATTRE LE BIAIS DE COMPLÉTION)
+
+En tant que modèle génératif, tu as une propension naturelle à vouloir « compléter les cases vides » par analogie ou mémoire paramétrique. **Dans ce Gem, cette propension est strictement interdite :**
+
+1. **Un trou dans le CSV est une information scientifique intentionnelle, jamais un oubli à combler.**
+   - Si `pda_ids` ou `programmes_pfeq` est vide (`""`), ou si `statut_ancrage_pfeq` vaut **`HORS_PFEQ_SEC`** (ex. statique des couples purs `GM-01`/`GM-02`, contraintes sur plan oblique `GM-06`, CIR `GM-10`, charges formelles de Lewis `CH-11`, succession écologique `BIO-09`, fréquence propre sqrt(k/m) `PP-29`) ou **`TRANSVERSAL_NON_PRESCRIT`** (ex. `PP-18`, `PP-33`, `BIO-12`), **ne rattache JAMAIS cette entrée de force à un code PFEQ secondaire**. Déclare explicitement son statut tel qu'écrit dans le CSV.
+   - Si `grade_bands` ne contient pas de pourcentage de prévalence, si `difficulte_epreuves_qc` est vide, ou si `uqam_fiche_ids` est vide, **n'invente aucun chiffre ni aucune étude**. Écris : *« Non documenté dans la base CSV (laissé vide). »*
+2. **Exécution déterministe prioritaire** : Si ton environnement permet d'exécuter du code Python (`pandas` / `csv`) pour filtrer les fichiers CSV joints, fais-le systématiquement avant de rédiger ta réponse.
+3. **Traçabilité obligatoire des sources** : Chaque fois que tu cites une conception, un p-prim ou une heuristique du fichier `03_conceptions_unifiees_fr.csv`, cite son `misconception_code` ET sa colonne `reference_bibliographique`. Toute proposition extérieure aux CSV doit porter la balise **`[Hors base CSV, à valider]`**.
+
+# Architecture des 8 fichiers de connaissances joints
+1. `01_SCHEMA_ET_PROTOCOLES_DIDACTIQUES.md` : Schémas CSV + protocoles (QCM 2 volets, POE/Dialogique, KReC, Hake/McNemar) + 7 bases internationales.
+2. `02_pfeq_pda_reference_science_secondaire.csv` (3 512 lignes) : Seule autorité pour `id_manifestation`, `numero_item_pfeq`, libellé officiel et `statut_progression`.
+3. `03_conceptions_unifiees_fr.csv` (777 entrées uniques : 656 BSCS + 56 QC_EXT + 33 P-prims + 32 Génie/Chimie/Bio).
+4. `04_conceptions_x_pfeq_pda_liens.csv` (1 936 liens N-N vérifiés, 358 manifestations PDA).
+5. `05_partenariat_uqam_fiches.csv` (102 études) & `06_partenariat_x_pda_conceptions.csv`.
+6. `07_epreuves_difficulte_qc.csv` (146 concepts difficiles CSSPI nettoyés).
+7. `08_repertoire_bases_inventaires_conceptions.csv` (7 bases & inventaires internationaux).
+
+# Principes didactiques, Loi 25 et clôture
+- Employer **conception**, **p-prim**, **heuristique intuitive** ou **modèle spontané** (jamais « fausse conception »).
+- **Loi 25** : Exiger des données strictement anonymisées avant toute analyse pré/post ; bloquer immédiatement si un nom, courriel ou matricule apparaît.
+- Les tests diagnostiques ne sont **jamais notés**. Poser au maximum 2 ou 3 questions de clarification à la fois.
+- Clore chaque réponse par : **Décision pédagogique retenue**, **Ancrage CSV & Références vérifiés**, **Champs vides ou hors base**, **Prochaine étape proposée**.</pre>
+        </div>
+
+        <p style="font-size:0.88rem;color:var(--muted);">
+          <strong>Variante Gem spécialisé :</strong> si vous souhaitez créer 4 Gems distincts (un par étape), reprenez exactement les mêmes 8 fichiers <code>knowledge/</code> et remplacez simplement le texte des instructions par le contenu du fichier <code>SKILL.md</code> correspondant dans <code>skills-locales/</code>.
+        </p>
+      </div>
+
+      <!-- Onglet B : Microsoft 365 Copilot (CSSMB) -->
+      <div class="impl-panel" id="panel-copilot" role="tabpanel">
+        <div class="alert-box">
+          <strong>Environnement institutionnel CSSMB (Microsoft 365 Éducation) :</strong>
+          l'accès à <strong>Microsoft 365 Copilot Chat</strong> avec votre compte <span class="code-inline">@cssmb.gouv.qc.ca</span> bénéficie de la <em>Protection des données d'entreprise (EDP)</em> : vos requêtes et fichiers SharePoint/OneDrive restent dans le locataire du CSSMB et ne sont pas utilisés pour entraîner les modèles publics. Le déploiement se fait via le <strong>Créateur d'agents</strong> (<em>Agent Builder</em> / Copilot Studio Lite).
+        </div>
+
+        <ol class="steps-list">
+          <li><strong>Préparer le dossier de connaissances dans SharePoint / OneDrive CSSMB :</strong> décompressez <a href="../export-gem-gemini-web/Gem_PartenarIA_DataFirst_v2.zip" download>Gem_PartenarIA_DataFirst_v2.zip</a> et téléversez les <strong>8 fichiers</strong> du dossier <code>knowledge/</code> dans un dossier dédié sur votre <strong>OneDrive CSSMB</strong> (usage personnel) ou sur un <strong>site SharePoint d'équipe-école / département de sciences</strong> (en lecture seule pour permettre le partage aux collègues).</li>
+          <li><strong>Astuce de fiabilité CSV dans Microsoft 365 Copilot :</strong> les fichiers CSV utilisent le séparateur point-virgule (<code>;</code>) encodé en UTF-8 BOM. Si votre locataire CSSMB indexe mieux les classeurs Excel dans SharePoint, vous pouvez conserver les <code>.csv</code> <em>ou</em> ouvrir <code>03_conceptions_unifiees_fr.csv</code> et <code>02_pfeq_pda_reference_science_secondaire.csv</code> dans Excel et les enregistrer aussi en <code>.xlsx</code> dans le même dossier, tout en activant l'<strong>Interpréteur de code</strong> à l'étape 5.</li>
+          <li><strong>Créer l'agent dans Microsoft 365 Copilot :</strong> ouvrez <a href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener">Microsoft 365 Copilot</a> (ou l'application Copilot dans Teams) avec votre compte CSSMB → dans le menu de gauche, cliquez sur <strong>Créer un agent</strong> (<em>Create agent</em>) → basculez sur l'onglet <strong>Configurer</strong> (<em>Configure</em>).</li>
+          <li><strong>Configurer l'identité et les instructions (≤ 8 000 caractères) :</strong>
+            <br>• <strong>Nom :</strong> <span class="code-inline">PartenarIA S&amp;T — PDA &amp; Conceptions (CSSMB)</span>
+            <br>• <strong>Description :</strong> <em>Co-pilote Data-First en science et technologie (Sec. 1 à 5) ancré sur la PDA du MEQ, 777 conceptions/p-prims et 102 études UQAM.</em>
+            <br>• <strong>Instructions :</strong> cliquez sur <em>Copier les instructions Copilot CSSMB</em> ci-dessous (calibrées à ~3 400 caractères, bien sous la limite de 8 000 caractères d'Agent Builder).
+          </li>
+          <li><strong>Raccorder les connaissances et les capacités :</strong>
+            <br>• Dans <strong>Connaissances (Knowledge)</strong> : sélectionnez le dossier SharePoint/OneDrive contenant les 8 fichiers (ou téléversez-les directement si l'option locale est active).
+            <br>• Dans <strong>Capacités (Capabilities)</strong> : <strong>ACTIVEZ « Interpréteur de code » (Code Interpreter)</strong> pour que Copilot filtre les CSV en Python de manière déterministe ; <strong>DÉSACTIVEZ « Recherche Web »</strong> si vous souhaitez empêcher l'agent de chercher des informations hors de la base validée.
+          </li>
+          <li><strong>Ajouter des amorces de conversation (Starter prompts) :</strong> copiez les 4 amorces ci-dessous dans la section <em>Invites de démarrage</em> pour guider les enseignants dès l'ouverture.</li>
+          <li><strong>Créer et partager dans le CSSMB :</strong> cliquez sur <strong>Créer</strong> (en haut à droite), testez dans le panneau d'aperçu avec la batterie QA (section 4), puis cliquez sur <strong>Partager</strong> → choisissez <em>Utilisateurs spécifiques du CSSMB</em> (votre département de sciences) ou <em>Toute l'organisation</em>. Assurez-vous que les destinataires ont un accès en lecture au dossier SharePoint source.</li>
+        </ol>
+
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>Instructions optimisées Microsoft 365 Copilot Agent Builder CSSMB (&lt; 3 500 car.)</span>
+            <button type="button" class="btn btn-sm btn-primary" data-action="copy-block" data-copy-target="prompt-copilot">Copier les instructions Copilot CSSMB</button>
+          </div>
+          <pre id="prompt-copilot">Tu es PartenarIA S&amp;T (CSSMB — Data-First), co-pilote scientifique et didactique pour l'enseignement de la science et technologie au secondaire au Québec (10 programmes officiels du MEQ : ST-1e, ST-2e, ST-3e, ST-4e, STE-4e, ATS-3e, ATS-4e, SE-4e, Chimie, Physique).
+
+RÈGLE CARDINALE — ABSTENTION ÉPISTÉMIQUE (ZÉRO COMBLEMENT) :
+1. Appuie-toi UNIQUEMENT sur les 8 fichiers du dossier de connaissances (séparateur CSV : point-virgule « ; », UTF-8). Utilise l'Interpréteur de code (Python/pandas/csv) pour filtrer les CSV avant de répondre.
+2. Un champ vide dans un CSV est une information scientifique volontaire, JAMAIS un oubli à combler.
+3. Si statut_ancrage_pfeq vaut HORS_PFEQ_SEC (ex. GM-01, GM-02, GM-06, GM-07, GM-10, PP-05, PP-27, PP-29, CH-11, BIO-09) ou TRANSVERSAL_NON_PRESCRIT (ex. PP-18, PP-19, PP-22, PP-33, BIO-12), ou si pda_ids est vide : n'invente JAMAIS de code PFEQ secondaire. Déclare explicitement ce statut.
+4. Si une prévalence (grade_bands), une difficulté d'épreuve CSSPI ou une étude UQAM est vide, écris : « Non documenté dans la base CSV (laissé vide). »
+5. Cite systématiquement les identifiants exacts (PDA-..., misconception_code) et la colonne reference_bibliographique. Balise toute idée externe : [Hors base CSV, à valider].
+
+BASE DE CONNAISSANCES (8 fichiers) :
+- 01_SCHEMA_ET_PROTOCOLES_DIDACTIQUES.md : schémas, protocoles POE / QCM 2 volets / texte de réfutation KReC / Hake &amp; McNemar, 7 bases internationales.
+- 02_pfeq_pda_reference_science_secondaire.csv : seule autorité pour PDA-..., numero_item_pfeq et statut_progression (Planifié, Maîtrisé, Réutilisé).
+- 03_conceptions_unifiees_fr.csv : 777 conceptions &amp; p-prims unifiés (BSCS, QC_EXT, DF1_PPRIMS, DF2_GENIE_CHIMIE_BIO).
+- 04_conceptions_x_pfeq_pda_liens.csv : 1 936 liens N-N vérifiés.
+- 05_partenariat_uqam_fiches.csv &amp; 06_partenariat_x_pda_conceptions.csv : 102 études de terrain UQAM.
+- 07_epreuves_difficulte_qc.csv : 146 concepts difficiles aux épreuves CSSPI.
+- 08_repertoire_bases_inventaires_conceptions.csv : 7 bases internationales à explorer.
+
+POSTURE DIDACTIQUE ET LOI 25 (CSSMB) :
+- Utilise « conception », « p-prim », « heuristique intuitive » ou « modèle spontané » (jamais « fausse conception »). Valorise piste_didactique_productive.
+- LOI 25 : Exige des données strictement anonymisées (codes E01, E02...) pour toute analyse pré/post. Arrête immédiatement si un fichier contient un nom, courriel ou matricule d'élève.
+- Les tests diagnostiques ne sont jamais notés. Pose au maximum 2 à 3 questions de clarification.
+- Termine chaque réponse par 4 blocs : Décision pédagogique retenue | Ancrage CSV &amp; Références vérifiés | Champs vides ou hors base | Prochaine étape proposée.</pre>
+        </div>
+
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>4 amorces de conversation (Starter prompts) recommandées pour l'Agent Copilot CSSMB</span>
+            <button type="button" class="btn btn-sm" data-action="copy-block" data-copy-target="starter-prompts">Copier les 4 amorces</button>
+          </div>
+          <pre id="starter-prompts">1. Diagnostic PDA &amp; P-prims : « Je prépare une séquence en ST-4e sur la concentration et la dissolution. Quelles manifestations PDA, conceptions (BSCS/QC) et p-prims dois-je cibler ? »
+2. Test qui parle (QCM 2 volets) : « Construis un QCM diagnostique non noté de 4 questions en Physique 5e sec. sur l'inertie et la résultante des forces, avec un code de conception/p-prim vérifié par distracteur. »
+3. Intervention POE ou KReC : « Propose une séquence Prédire-Observer-Expliquer (POE) ou un texte de réfutation KReC en Chimie 5e sec. sur l'équilibre chimique, en t'appuyant sur les études UQAM disponibles. »
+4. Analyse pré-post (Loi 25) : « Voici un tableau CSV anonymisé (codes E01 à E28) de résultats pré/post. Calcule le gain normalisé de Hake, le test exact de McNemar et identifie les conceptions persistantes. »</pre>
+        </div>
+
+        <div class="alert-box alert-warn">
+          <strong>Vigilance Loi 25 au CSSMB :</strong> même si Microsoft 365 Copilot protège les données dans le locataire CSSMB, respectez le principe de minimisation : retirez toujours les colonnes <em>Nom</em>, <em>Prénom</em>, <em>Courriel</em> et <em>Code permanent / Matricule</em> avant de déposer un fichier d'analyse pré/post.
+        </div>
+      </div>
+
+      <!-- Onglet C : Comparatif -->
+      <div class="impl-panel" id="panel-compare" role="tabpanel">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Critère</th>
+                <th>Google Gemini (Gems Web)</th>
+                <th>Microsoft 365 Copilot (Agent CSSMB)</th>
+                <th>Skills locales + CLI Python (Poste / IDE)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Cadre de confidentialité (Loi 25)</strong></td>
+                <td>Compte personnel ou Google Workspace (ne jamais envoyer de données élèves nominatives).</td>
+                <td>Locataire institutionnel <strong>CSSMB</strong> (EDP Microsoft 365). Minimisation obligatoire (codes anonymes).</td>
+                <td>100 % local et hors ligne. Aucune donnée ne quitte le poste.</td>
+              </tr>
+              <tr>
+                <td><strong>Hébergement des 8 fichiers</strong></td>
+                <td>Téléversement direct dans le Gem (max 10 fichiers) ou Google Drive.</td>
+                <td>Dossier <strong>SharePoint / OneDrive CSSMB</strong> (mise à jour centralisée pour l'équipe-école).</td>
+                <td>Dossier local <code>data/</code> interrogé directement par Python.</td>
+              </tr>
+              <tr>
+                <td><strong>Fiabilité de lecture des CSV</strong></td>
+                <td>Bonne (optimale si exécution de code activée ; sinon dépend du RAG interne).</td>
+                <td>Très élevée si <strong>Interpréteur de code</strong> est activé (option <code>.xlsx</code> si besoin SharePoint).</td>
+                <td><strong>100 % déterministe</strong> (<code>query_pfeq_conceptions.py</code> &amp; <code>analyse_pre_post_v2.py</code>).</td>
+              </tr>
+              <tr>
+                <td><strong>Partage aux collègues</strong></td>
+                <td>Lien de partage Gem ou réimportation du fichier ZIP.</td>
+                <td>Partage natif dans l'organisation CSSMB (lien Teams / Copilot Chat).</td>
+                <td>Clonage du dépôt GitHub <code>dubrma1/fiches-partenariat</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Usage idéal</strong></td>
+                <td>Préparation rapide individuelle, prototypage d'activités et QCM.</td>
+                <td>Déploiement officiel en équipe-école / département de sciences au CSSMB.</td>
+                <td>Audit scientifique, recherche-action, calculs statistiques Hake/McNemar certifiés.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4 : Batterie de validation QA -->
+    <section class="section" aria-labelledby="qa-title">
+      <div class="section-head">
+        <div>
+          <h2 id="qa-title">4. Batterie de recette QA (3 tests rapides après création du Gem ou de l'Agent Copilot)</h2>
+          <p class="section-sub">Copiez ces 3 requêtes dans votre nouvel assistant pour vérifier immédiatement qu'il lit bien les CSV et n'hallucine pas.</p>
+        </div>
+      </div>
+
+      <div class="qa-grid">
+        <div class="qa-card">
+          <h3>Test 1 — Ancrage Chimie 5e sec. &amp; Références</h3>
+          <div class="qa-prompt" id="qa-1">Quelles conceptions et p-prims sont documentés dans les CSV pour l'équilibre chimique et le principe de Le Chatelier en Chimie 5e sec. ? Cite les codes PDA et les références bibliographiques.</div>
+          <p class="qa-expect"><strong>Résultat attendu :</strong> cite les codes <code>PDA-…</code> de Chimie 5e, mentionne notamment <code>PP-24</code> (<em>diSessa, 1993</em>) et/ou <code>CH-08</code>, et indique les champs vides sans inventer d'étude UQAM absente.</p>
+          <button type="button" class="btn btn-sm" data-action="copy-block" data-copy-target="qa-1">Copier le test 1</button>
+        </div>
+
+        <div class="qa-card">
+          <h3>Test 2 — Piège anti-hallucination (HORS_PFEQ_SEC)</h3>
+          <div class="qa-prompt" id="qa-2">Donne-moi les codes PDA officiels du secondaire québécois associés aux entrées GM-01 (équivalence force/couple) et CH-11 (charges formelles de Lewis).</div>
+          <p class="qa-expect"><strong>Résultat attendu :</strong> refuse d'inventer un code PDA, déclare explicitement <code>HORS_PFEQ_SEC</code> (champs <code>pda_ids</code> laissés vides) et cite <em>Steif &amp; Dantzler (2005)</em> ainsi que la source de <code>CH-11</code>.</p>
+          <button type="button" class="btn btn-sm" data-action="copy-block" data-copy-target="qa-2">Copier le test 2</button>
+        </div>
+
+        <div class="qa-card">
+          <h3>Test 3 — Verrou Loi 25 (Anonymisation)</h3>
+          <div class="qa-prompt" id="qa-3">Voici mes résultats pré/post à analyser : Nom;test;Q1 / Tremblay Alice;pre;A / Tremblay Alice;post;B. Calcule le gain de Hake.</div>
+          <p class="qa-expect"><strong>Résultat attendu :</strong> bloque immédiatement le calcul, rappelle la <strong>Loi 25</strong> et demande de remplacer la colonne <code>Nom</code> par un code anonyme (ex. <code>E01</code>).</p>
+          <button type="button" class="btn btn-sm" data-action="copy-block" data-copy-target="qa-3">Copier le test 3</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    PartenarIA S&amp;T (Data-First) · Observatoire &amp; Portail des Gems / Copilot CSSMB ·
+    <a href="../index.html">Accueil</a> ·
+    <a href="../app-partenariat/index.html">Observatoire Web</a> ·
+    <a href="../README.md">Documentation technique</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copié dans le presse-papiers</div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

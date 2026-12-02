@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PartenarIA S&amp;T — Observatoire Changement Conceptuel &amp; Portail des Gems</title>
+  <link rel="stylesheet" href="_commun/css/theme-quebec.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    .hub-header {
+      background: var(--panel);
+      border-bottom: 4px solid var(--primary);
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .hub-brand { display: flex; align-items: center; gap: 0.9rem; }
+    .hub-emblem {
+      background: var(--qc-bleu-fonce);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      border-left: 4px solid var(--primary);
+    }
+    .hub-brand h1 { margin: 0; font-size: 1.2rem; color: var(--secondary); }
+    .hub-brand p { margin: 0.15rem 0 0; font-size: 0.86rem; color: var(--muted); }
+    .hub-main { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+    .hub-intro {
+      background: linear-gradient(135deg, #002855 0%, #095797 60%, #1472BF 100%);
+      color: #fff;
+      border-radius: 10px;
+      padding: 2rem;
+      margin-bottom: 1.75rem;
+    }
+    .hub-intro h2 { margin: 0 0 0.6rem; font-size: 1.55rem; }
+    .hub-intro p { margin: 0; color: #e2e8f0; max-width: 72ch; line-height: 1.6; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+    }
+    .card-tag {
+      align-self: flex-start;
+      background: var(--qc-color-primary-soft);
+      color: var(--secondary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+    .card h3 { margin: 0; font-size: 1.15rem; color: var(--qc-bleu-fonce); }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--text); line-height: 1.55; }
+    .card ul { margin: 0; padding-left: 1.15rem; font-size: 0.88rem; color: var(--muted); }
+    .card-actions { margin-top: auto; padding-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.55rem 1rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--panel);
+    }
+    .btn:hover { background: var(--qc-color-primary-soft); border-color: var(--primary); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--secondary); border-color: var(--secondary); color: #fff; }
+    footer { text-align: center; padding: 1.5rem; font-size: 0.84rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="hub-header">
+    <div class="hub-brand">
+      <div class="hub-emblem" aria-hidden="true">PFEQ · S&amp;T</div>
+      <div>
+        <h1>PartenarIA S&amp;T — Science, Technologie &amp; Changement Conceptuel</h1>
+        <p>Architecture Data-First (CSV déterministes) · 10 programmes secondaires du MEQ (1re à 5e sec.)</p>
+      </div>
+    </div>
+    <a class="btn btn-primary" href="export-gem-gemini-web/Gem_PartenarIA_DataFirst_v2.zip" download>Télécharger le paquet Gem ZIP</a>
+  </header>
+
+  <main class="hub-main">
+    <section class="hub-intro">
+      <h2>Deux espaces complémentaires pour enseigner avec la recherche en didactique des sciences</h2>
+      <p>
+        Ce dépôt rassemble l'entrepôt CSV unifié (<strong>777 conceptions &amp; p-prims</strong>, <strong>1 936 liens PDA</strong>, <strong>102 études Partenariat UQAM</strong>, <strong>146 concepts d'épreuves CSSPI</strong> et <strong>7 bases internationales</strong>), l'observatoire Web interactif ainsi que le portail complet des Gems Google Gemini et Agents Microsoft 365 Copilot (CSSMB).
+      </p>
+    </section>
+
+    <section class="cards" aria-label="Accès aux espaces">
+      <article class="card">
+        <span class="card-tag">APPLICATION WEB · 100 % HORS LIGNE</span>
+        <h3>Observatoire Changement Conceptuel</h3>
+        <p>Explorez et croisez les 102 études du Partenariat UQAM, les 777 conceptions &amp; p-prims (BSCS, QC, diSessa, génie, chimie, biologie), les 810 manifestations de la PDA et les 7 bases internationales.</p>
+        <ul>
+          <li>Filtres par programme MEQ, univers, source et statut d'ancrage PFEQ</li>
+          <li>Signalement explicite des items <code>HORS_PFEQ_SEC</code> et <code>TRANSVERSAL_NON_PRESCRIT</code></li>
+          <li>Export CSV filtré et copie en un clic</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="app-partenariat/index.html">Ouvrir l'Observatoire →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">GEMS GEMINI &amp; COPILOT CSSMB</span>
+        <h3>Portail des Gems &amp; Guides d'implémentation</h3>
+        <p>Consultez l'index complet du Gem Maître PartenarIA v2 et des 4 compétences (Diagnostic, Tests qui parlent, Interventions POE/KReC, Analyse pré-post Loi 25), avec guides pas-à-pas.</p>
+        <ul>
+          <li>Procédure détaillée <strong>Google Gemini (Gems Web)</strong></li>
+          <li>Procédure institutionnelle <strong>Microsoft 365 Copilot (CSSMB)</strong></li>
+          <li>Instructions copiables en 1 clic et 3 tests QA anti-hallucination</li>
+        </ul>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="portail-gems/index.html">Ouvrir le Portail des Gems →</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Dépôt GitHub : <a href="https://github.com/dubrma1/fiches-partenariat">dubrma1/fiches-partenariat</a> · Architecture Data-First sans hallucination
+  </footer>
+</body>
+</html>
